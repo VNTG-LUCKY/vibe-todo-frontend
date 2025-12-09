@@ -1,4 +1,5 @@
-const API_BASE_URL = 'http://localhost:5000/api/todos';
+// 환경변수에서 API 기본 URL 가져오기 (없으면 기본값 사용)
+const API_BASE_URL = import.meta.env.VITE_API_BASE_URL || 'http://localhost:5000/api/todos';
 
 // 모든 할일 조회
 export const getTodos = async () => {
